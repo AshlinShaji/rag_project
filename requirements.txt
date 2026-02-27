@@ -1,0 +1,23 @@
+# RAG System Requirements
+# Install with: pip install -r requirements.txt
+
+requests>=2.28.0     # For calling the Ollama local API (HTTP requests)
+
+# That's the ONLY external dependency!
+#
+# Everything else uses Python's built-in libraries:
+#   - math   → cosine similarity calculation
+#   - re     → text cleaning / tokenization
+#   - os     → reading environment variables
+#   - json   → parsing Ollama API responses
+#
+# ── Ollama Setup (not a pip package — install separately) ──────────────────
+# 1. Download Ollama: https://ollama.com
+# 2. In a terminal run:  ollama serve
+# 3. Pull a model:       ollama pull llama3
+#
+# Other models you can use (just change OLLAMA_MODEL in rag_system.py):
+#   ollama pull mistral       → great for reasoning
+#   ollama pull gemma2        → Google's open model
+#   ollama pull phi3          → Microsoft's small but smart model
+#   ollama pull llama3.2      → smaller, faster llama

@@ -1,0 +1,5 @@
+Artificial Intelligence
+
+Artificial Intelligence (AI) is a branch of computer science that focuses on building systems capable of performing tasks that typically require human intelligence. These tasks include reasoning, problem-solving, learning from experience, understanding language, and recognizing patterns. AI systems are designed to simulate intelligent behavior using algorithms and data.
+AI can be categorized into narrow AI and general AI. Narrow AI refers to systems designed for specific tasks such as image recognition or speech translation. General AI, which is still theoretical, aims to replicate human-level intelligence across multiple domains.
+Applications of AI are widely seen in healthcare, finance, transportation, and e-commerce. Examples include recommendation systems, fraud detection, autonomous vehicles, and virtual assistants. AI continues to evolve as computational power and data availability increase.

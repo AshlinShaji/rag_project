@@ -1,0 +1,7 @@
+Deep Learning
+
+Deep Learning is a specialized branch of machine learning that uses artificial neural networks with multiple layers to model complex patterns in data. These neural networks are inspired by the structure and function of the human brain.
+
+Deep learning models perform exceptionally well in tasks such as image recognition, speech recognition, and natural language processing. Convolutional Neural Networks (CNNs) are commonly used for image-related tasks, while Recurrent Neural Networks (RNNs) and Transformers are used for sequence data.
+
+One major advantage of deep learning is its ability to automatically extract features from raw data. However, it requires large datasets and significant computational power to train effectively.

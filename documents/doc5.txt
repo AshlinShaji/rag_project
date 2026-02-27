@@ -1,0 +1,7 @@
+Computer Vision
+
+Computer Vision is a field of artificial intelligence that enables machines to interpret and understand visual information from images and videos. It involves techniques for image classification, object detection, segmentation, and facial recognition.
+
+Deep learning models, particularly Convolutional Neural Networks (CNNs), play a crucial role in modern computer vision systems. These models automatically extract features such as edges, shapes, and textures from images.
+
+Computer vision is widely applied in autonomous vehicles, medical imaging, surveillance systems, and augmented reality. The combination of large datasets and powerful GPUs has significantly improved the accuracy of vision-based AI systems.

@@ -1,0 +1,7 @@
+Machine Learning
+
+Machine Learning (ML) is a subset of artificial intelligence that enables systems to learn from data without being explicitly programmed. Instead of writing fixed rules, developers provide algorithms that identify patterns in data and make predictions or decisions.
+
+There are three main types of machine learning: supervised learning, unsupervised learning, and reinforcement learning. Supervised learning uses labeled data to train models, while unsupervised learning identifies hidden patterns in unlabeled data. Reinforcement learning focuses on training agents through rewards and penalties.
+
+Machine learning is widely used in spam detection, recommendation systems, medical diagnosis, and stock price prediction. The effectiveness of ML models depends on data quality, feature selection, and model optimization.
